@@ -1,2 +1,3 @@
-# My first Python program!
-print("Hello, World!")
+from app import main
+
+main()
