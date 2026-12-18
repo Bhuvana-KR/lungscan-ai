@@ -1,0 +1,184 @@
+{
+  "num_test_images": 76,
+  "iou_threshold_primary": 0.5,
+  "score_threshold": 0.5,
+  "nms_iou_threshold": 0.35,
+  "precision": 0.8395,
+  "recall": 0.8947,
+  "f1_score": 0.8662,
+  "mAP_50": 0.9156,
+  "mAP_25": 0.9277,
+  "mAP_50_95": 0.6981,
+  "mean_iou": 0.8803,
+  "confusion_counts": {
+    "true_positives": 68,
+    "false_positives": 13,
+    "false_negatives": 8,
+    "total_ground_truth_nodules": 76
+  },
+  "iou_sweep_aps": {
+    "0.50": 0.9156,
+    "0.55": 0.9156,
+    "0.60": 0.9156,
+    "0.65": 0.889,
+    "0.70": 0.8635,
+    "0.75": 0.8385,
+    "0.80": 0.7207,
+    "0.85": 0.6199,
+    "0.90": 0.2944,
+    "0.95": 0.0087
+  },
+  "pr_curve": [
+    {
+      "threshold": 0.05,
+      "precision": 0.699,
+      "recall": 0.9474
+    },
+    {
+      "threshold": 0.1,
+      "precision": 0.7396,
+      "recall": 0.9342
+    },
+    {
+      "threshold": 0.15,
+      "precision": 0.7419,
+      "recall": 0.9079
+    },
+    {
+      "threshold": 0.2,
+      "precision": 0.7753,
+      "recall": 0.9079
+    },
+    {
+      "threshold": 0.25,
+      "precision": 0.8023,
+      "recall": 0.9079
+    },
+    {
+      "threshold": 0.3,
+      "precision": 0.8023,
+      "recall": 0.9079
+    },
+    {
+      "threshold": 0.35,
+      "precision": 0.8023,
+      "recall": 0.9079
+    },
+    {
+      "threshold": 0.4,
+      "precision": 0.8,
+      "recall": 0.8947
+    },
+    {
+      "threshold": 0.45,
+      "precision": 0.8193,
+      "recall": 0.8947
+    },
+    {
+      "threshold": 0.5,
+      "precision": 0.8395,
+      "recall": 0.8947
+    },
+    {
+      "threshold": 0.55,
+      "precision": 0.85,
+      "recall": 0.8947
+    },
+    {
+      "threshold": 0.6,
+      "precision": 0.8831,
+      "recall": 0.8947
+    },
+    {
+      "threshold": 0.65,
+      "precision": 0.8933,
+      "recall": 0.8816
+    },
+    {
+      "threshold": 0.7,
+      "precision": 0.8933,
+      "recall": 0.8816
+    },
+    {
+      "threshold": 0.75,
+      "precision": 0.8933,
+      "recall": 0.8816
+    },
+    {
+      "threshold": 0.8,
+      "precision": 0.9041,
+      "recall": 0.8684
+    },
+    {
+      "threshold": 0.85,
+      "precision": 0.9041,
+      "recall": 0.8684
+    },
+    {
+      "threshold": 0.9,
+      "precision": 0.9155,
+      "recall": 0.8553
+    },
+    {
+      "threshold": 0.95,
+      "precision": 0.942,
+      "recall": 0.8553
+    }
+  ],
+  "test_examples": [
+    {
+      "filename": "test_example_01.png",
+      "path": "C:\\Users\\Bhuvana K R\\OneDrive\\Desktop\\DL_LCD\\artifacts\\test_predictions\\test_example_01.png",
+      "source_id": "715",
+      "series_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.161067514225109999586362698069",
+      "gt_count": 1,
+      "pred_count": 1,
+      "top_score": 0.9993
+    },
+    {
+      "filename": "test_example_02.png",
+      "path": "C:\\Users\\Bhuvana K R\\OneDrive\\Desktop\\DL_LCD\\artifacts\\test_predictions\\test_example_02.png",
+      "source_id": "470",
+      "series_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.905371958588660410240398317235",
+      "gt_count": 1,
+      "pred_count": 1,
+      "top_score": 0.9993
+    },
+    {
+      "filename": "test_example_03.png",
+      "path": "C:\\Users\\Bhuvana K R\\OneDrive\\Desktop\\DL_LCD\\artifacts\\test_predictions\\test_example_03.png",
+      "source_id": "688",
+      "series_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.161067514225109999586362698069",
+      "gt_count": 1,
+      "pred_count": 1,
+      "top_score": 0.9992
+    },
+    {
+      "filename": "test_example_04.png",
+      "path": "C:\\Users\\Bhuvana K R\\OneDrive\\Desktop\\DL_LCD\\artifacts\\test_predictions\\test_example_04.png",
+      "source_id": "327",
+      "series_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.206097113343059612247503064658",
+      "gt_count": 1,
+      "pred_count": 1,
+      "top_score": 0.9991
+    },
+    {
+      "filename": "test_example_05.png",
+      "path": "C:\\Users\\Bhuvana K R\\OneDrive\\Desktop\\DL_LCD\\artifacts\\test_predictions\\test_example_05.png",
+      "source_id": "642",
+      "series_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.187451715205085403623595258748",
+      "gt_count": 1,
+      "pred_count": 2,
+      "top_score": 0.9991
+    },
+    {
+      "filename": "test_example_06.png",
+      "path": "C:\\Users\\Bhuvana K R\\OneDrive\\Desktop\\DL_LCD\\artifacts\\test_predictions\\test_example_06.png",
+      "source_id": "994",
+      "series_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.148229375703208214308676934766",
+      "gt_count": 1,
+      "pred_count": 1,
+      "top_score": 0.9991
+    }
+  ]
+}
